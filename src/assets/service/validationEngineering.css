@@ -1,0 +1,394 @@
+.clinical-header-section {
+  width: 100%;
+  min-height: 110px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border-bottom: 5px solid #fff;
+}
+
+.clinical-header-overlay {
+  width: 100%;
+  min-height: 110px;
+  background: rgba(0, 25, 40, 0.64); /* dark overlay */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.clinical-header-title {
+  color: #fff;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 2.6rem;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+
+.clinical-header-breadcrumb {
+  color: #b2e6f6;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1.16rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.clinical-header-breadcrumb .divider {
+  margin: 0 7px;
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .clinical-header-title {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+  }
+  .clinical-header-breadcrumb {
+    font-size: 0.97rem;
+  }
+  .clinical-header-section,
+  .clinical-header-overlay {
+    min-height: 74px;
+  }
+}
+
+/* Validation Intro Section */
+.validation-intro-section {
+  background: #fff;
+  padding: 32px 12px 12px 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.validation-intro-container {
+  display: flex;
+  align-items: flex-start;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 28px;
+}
+
+.validation-intro-text {
+  flex: 1 1 56%;
+  font-size: 1.08rem;
+  color: #344;
+  line-height: 1.8;
+}
+
+.validation-intro-image {
+  flex: 1 1 44%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 220px;
+  max-width: 400px;
+}
+
+.validation-intro-image img {
+  width: 100%;
+  max-width: 390px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 880px) {
+  .validation-intro-container {
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+  }
+  .validation-intro-image {
+    width: 100%;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  .validation-intro-text {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .validation-intro-section {
+    padding: 10px 3px;
+  }
+  .validation-intro-image img {
+    max-width: 98vw;
+  }
+  .validation-intro-container {
+    gap: 9px;
+  }
+  .validation-intro-text {
+    font-size: 0.90rem;
+  }
+}
+
+/* ===== Validation Intro Section ===== */
+.validation-intro-section {
+  background: #fff;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.validation-intro-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  gap: 40px;
+}
+
+/* ===== Text Side ===== */
+.validation-intro-text {
+  flex: 1 1 55%;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.validation-intro-text h2 {
+  color: #1e73be; /* Blue heading like in your image */
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 25px 0 15px;
+}
+
+.validation-intro-text p {
+  margin-bottom: 14px;
+}
+
+.validation-intro-text ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 15px 0 0;
+}
+
+.validation-intro-text ul li {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 10px;
+  color: #222;
+  line-height: 1.6;
+}
+
+.validation-intro-text ul li::before {
+  content: "⚙️";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #1e73be;
+  font-size: 0.9rem;
+}
+
+/* ===== Image Side ===== */
+.validation-intro-image {
+  flex: 1 1 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.validation-intro-image img {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Responsive ===== */
+
+/* Tablets and small laptops */
+@media (max-width: 992px) {
+  .validation-intro-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: left;
+    gap: 25px;
+  }
+
+  .validation-intro-text {
+    width: 100%;
+  }
+
+  .validation-intro-image {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .validation-intro-image img {
+    max-width: 80%;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .validation-intro-section {
+    padding: 30px 10px;
+  }
+
+  .validation-intro-container {
+    gap: 20px;
+  }
+
+  .validation-intro-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .validation-intro-text h2 {
+    font-size: 1.3rem;
+    margin-top: 15px;
+  }
+
+  .validation-intro-image img {
+    width: 95%;
+    max-width: 95%;
+    border-radius: 6px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 400px) {
+  .validation-intro-text {
+    font-size: 0.9rem;
+  }
+
+  .validation-intro-text h2 {
+    font-size: 1.2rem;
+  }
+}
+
+p {
+    font-size: 16px;
+    line-height: 26px;
+    margin: 0 0 15px;
+    font-family: "Open Sans", sans-serif;
+    color: rgb(19, 13, 13);
+}
+
+/* Prosperity Section Styles */
+.prosperity-section {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  margin: 0;
+  padding: 0;
+}
+
+.prosperity-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(25, 40, 50, 0.57);
+  z-index: 1;
+}
+
+.prosperity-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1350px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 52px;
+}
+
+.prosperity-title {
+  color: #fff;
+  font-size: 2.1rem;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: 1px;
+}
+
+.prosperity-desc {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.prosperity-contact-btn {
+  background: #3498db;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 3px;
+  padding: 18px 38px 18px 26px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  margin-left: 32px;
+  box-shadow: 0 2px 8px rgba(30, 60, 120, 0.07);
+  display: flex;
+  align-items: center;
+}
+
+.prosperity-contact-btn:hover {
+  background: #2172b8;
+  color: #fff;
+}
+
+/* Mobile responsive styles for prosperity section */
+@media (max-width: 900px) {
+  .prosperity-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 26px 18px;
+    gap: 24px;
+  }
+  .prosperity-contact-btn {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+    margin-top: 18px;
+  }
+  .prosperity-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+  }
+  .prosperity-desc {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .prosperity-section {
+    min-height: 120px;
+  }
+  .prosperity-title {
+    font-size: 1.1rem;
+  }
+  .prosperity-desc {
+    font-size: 0.95rem;
+  }
+  .prosperity-content {
+    padding: 16px 6px;
+  }
+}
+
+

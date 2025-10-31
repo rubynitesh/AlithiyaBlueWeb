@@ -1,0 +1,161 @@
+/* Scoped fixes for #ts-working-process */
+/* #ts-working-process .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -15px;
+  margin-right: -15px;
+} */
+
+#ts-working-process .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 0;
+  margin-right: 0;
+  gap: 0;
+}
+#ts-working-process .row > * {
+  margin: 0;
+  padding: 0;
+}
+
+/* Animation */
+/* 🔹 Initial state for all children */
+#ts-working-process .row > * {
+  opacity: 0;
+  transform: translateY(40px); /* Start slightly lower */
+  transition: all 0.6s ease-out;
+}
+
+/* 🔹 Fade-in & slide-up animation */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🔹 Apply animation with delay for stagger effect */
+#ts-working-process .row > * {
+  animation: fadeSlideUp 0.8s ease-out forwards;
+}
+
+#ts-working-process .row > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+#ts-working-process .row > *:nth-child(2) {
+  animation-delay: 0.3s;
+}
+#ts-working-process .row > *:nth-child(3) {
+  animation-delay: 0.5s;
+}
+#ts-working-process .row > *:nth-child(4) {
+  animation-delay: 0.7s;
+}
+
+
+/* ensure bootstrap-like center helper works */
+#ts-working-process .justify-content-center {
+  justify-content: center !important;
+}
+
+/* Make each working box a consistent column so icons align on the same horizontal line */
+.ts-working-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 320px;        /* important: keeps all boxes same height so their icons are parallel */
+  padding-top: 10px;
+  margin-bottom: 32px;
+}
+
+/* Icon circle wrapper */
+.ts-working-box .working-icon-wrapper {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 1px solid #55b6e4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  position: relative;
+  z-index: 2;
+  padding: 10px;
+}
+
+/* inner icon (keeps image centered) */
+.ts-working-box .working-icon {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e2e4d9;
+  position: relative;
+}
+
+/* number badge */
+.working-process-number {
+  position: absolute;
+  top: -12px;       /* pull badge a bit above the circle */
+  right: -12px;     /* place at top-right outside the circle */
+  background: #55b6e4;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  color: #000;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* title under icon */
+.ts-working-box h3 {
+  font-size: 18px;
+  color: #1077e0;
+  margin-top: 8px;
+}
+
+/* temporarily disable the :after arrow that was shifting layout;
+   re-enable later with correct positioning if you need it */
+.ts-working-box .working-icon-wrapper .working-icon:after {
+  display: none !important;
+}
+
+/* responsive adjustments */
+@media (max-width: 992px) {
+  .ts-working-box {
+    min-height: auto;
+    padding-top: 8px;
+  }
+  .ts-working-box .working-icon-wrapper {
+    width: 160px;
+    height: 160px;
+  }
+  .working-process-number {
+    top: -10px;
+    right: -10px;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 16px;
+  }
+}
+
+.ts-working-box .working-icon-wrapper .working-icon:after {
+    position: absolute;
+    content: "";
+    background-image: url(../../image/arrow.png);
+    right: 75px;
+    top: 50%;
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+}

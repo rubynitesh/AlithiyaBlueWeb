@@ -1,0 +1,132 @@
+.top-bar {
+  position: fixed;          /* Stays fixed */
+  top: 0;                   /* At very top */
+  left: 0;
+  width: 100%;
+  background-color: #3b82b8;
+  padding: 10px 0;
+  z-index: 1001;            /* On top of header */
+
+   /* Animation */
+  transform: translateY(-100%);
+  animation: slideDown 0.6s ease-out forwards;
+}
+
+/* 🔹 Topbar icons */
+.topbar-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.topbar-icons a {
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.topbar-icons a:hover {
+  color: #ffd700;
+}
+
+/* 🔹 Button */
+.topbar-btn {
+  background: #000;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 6px 16px;
+  transition: background 0.3s ease;
+}
+
+.topbar-btn:hover {
+  background: #333;
+}
+
+/* 🔹 Responsive (Mobile First) */
+main {
+  margin-top: calc(40px + 9rem); /* Push content below fixed bars */
+}
+
+@media (max-width: 768px) {
+  /* Make top-bar flex stack */
+  .top-bar .topbar-container {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+/* 🔹 Responsive for Top Bar */
+@media (max-width: 768px) {
+  .top-bar .topbar-container {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .topbar-icons {
+    justify-content: center;
+  }
+
+  .topbar-btn {
+    font-size: 14px;
+    padding: 5px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar-icons a {
+    font-size: 14px;
+  }
+
+  .topbar-btn {
+    font-size: 13px;
+    padding: 4px 10px;
+  }
+}
+
+
+
+/* Flexbox container */
+.topbar-container {
+  display: flex;
+  justify-content: space-between; /* Social icons left, button right */
+  align-items: center;
+  max-width: 129rem;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+/* Social icons (left) */
+.topbar-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.topbar-icons a {
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.topbar-icons a:hover {
+  color: #ffd700;
+}
+
+/* Button (right) */
+.topbar-btn {
+  background: #000;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 6px 16px;
+  transition: background 0.3s ease;
+}
+
+.topbar-btn:hover {
+  background: #333;
+}
+body {
+  overflow-x: hidden; /* Prevent horizontal scrollbar */
+}
+

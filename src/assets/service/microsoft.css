@@ -1,0 +1,294 @@
+.clinical-header-section {
+  width: 100%;
+  min-height: 110px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border-bottom: 5px solid #fff;
+}
+
+.clinical-header-overlay {
+  width: 100%;
+  min-height: 110px;
+  background: rgba(0, 25, 40, 0.64); /* dark overlay */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.clinical-header-title {
+  color: #fff;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 2.6rem;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+
+.clinical-header-breadcrumb {
+  color: #b2e6f6;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1.16rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.clinical-header-breadcrumb .divider {
+  margin: 0 7px;
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .clinical-header-title {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+  }
+  .clinical-header-breadcrumb {
+    font-size: 0.97rem;
+  }
+  .clinical-header-section,
+  .clinical-header-overlay {
+    min-height: 74px;
+  }
+}
+
+/* ===========================
+   MICROSOFT SECTION
+=========================== */
+
+.microsoft-container {
+  width: 100%;
+  padding: 60px 8%;
+  background-color: #ffffff;
+}
+
+.microsoft-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Left text section */
+.microsoft-text {
+  flex: 1 1 60%;
+  color: #333;
+}
+
+.microsoft-text p {
+  line-height: 1.7;
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-align: justify;
+  color: #444;
+}
+
+.microsoft-text h3 {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* List style */
+.microsoft-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.microsoft-list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #222;
+}
+
+.microsoft-list li::before {
+  content: "➤";
+  position: absolute;
+  left: 0;
+  color: #007bff;
+  font-size: 14px;
+}
+
+/* Right image section */
+.microsoft-image {
+  flex: 1 1 35%;
+  text-align: center;
+}
+
+.microsoft-image img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .microsoft-content {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+
+  .microsoft-image {
+    flex: 1 1 100%;
+    margin-bottom: 30px;
+  }
+
+  .microsoft-text {
+    flex: 1 1 100%;
+  }
+
+  .microsoft-image img {
+    max-width: 90%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .microsoft-container {
+    padding: 40px 6%;
+  }
+
+  .microsoft-text p {
+    font-size: 15px;
+  }
+
+  .microsoft-text h3 {
+    font-size: 17px;
+  }
+
+  .microsoft-list li {
+    font-size: 14px;
+  }
+}
+
+/* Prosperity Section Styles */
+.prosperity-section {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  margin: 0;
+  padding: 0;
+}
+
+.prosperity-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(25, 40, 50, 0.57);
+  z-index: 1;
+}
+
+.prosperity-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1350px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 52px;
+}
+
+.prosperity-title {
+  color: #fff;
+  font-size: 2.1rem;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: 1px;
+}
+
+.prosperity-desc {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.prosperity-contact-btn {
+  background: #3498db;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 3px;
+  padding: 18px 38px 18px 26px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  margin-left: 32px;
+  box-shadow: 0 2px 8px rgba(30, 60, 120, 0.07);
+  display: flex;
+  align-items: center;
+}
+
+.prosperity-contact-btn:hover {
+  background: #2172b8;
+  color: #fff;
+}
+
+/* Mobile responsive styles for prosperity section */
+@media (max-width: 900px) {
+  .prosperity-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 26px 18px;
+    gap: 24px;
+  }
+  .prosperity-contact-btn {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+    margin-top: 18px;
+  }
+  .prosperity-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+  }
+  .prosperity-desc {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .prosperity-section {
+    min-height: 120px;
+  }
+  .prosperity-title {
+    font-size: 1.1rem;
+  }
+  .prosperity-desc {
+    font-size: 0.95rem;
+  }
+  .prosperity-content {
+    padding: 16px 6px;
+  }
+}

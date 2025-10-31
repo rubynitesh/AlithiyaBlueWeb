@@ -1,0 +1,404 @@
+.clinical-header-section {
+  width: 100%;
+  min-height: 110px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border-bottom: 5px solid #fff;
+}
+
+.clinical-header-overlay {
+  width: 100%;
+  min-height: 110px;
+  background: rgba(0, 25, 40, 0.64); /* dark overlay */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.clinical-header-title {
+  color: #fff;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 2.6rem;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+
+.clinical-header-breadcrumb {
+  color: #b2e6f6;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1.16rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.clinical-header-breadcrumb .divider {
+  margin: 0 7px;
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .clinical-header-title {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+  }
+  .clinical-header-breadcrumb {
+    font-size: 0.97rem;
+  }
+  .clinical-header-section,
+  .clinical-header-overlay {
+    min-height: 74px;
+  }
+}
+
+/* ------------------------------------------- */
+/* ✅ We can help you to Section Styles */
+/* ------------------------------------------- */
+.bigdata-help {
+  margin-top: 40px;
+  margin-bottom: 50px;
+}
+
+.bigdata-help h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+/* Help list */
+.bigdata-help ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bigdata-help li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 28px;
+  line-height: 1.7;
+  font-size: 16px;
+  color: #333;
+  text-align: justify;
+}
+
+/* Custom icon before list item */
+.bigdata-help li::before {
+  content: "❯";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  color: #0077cc;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* ------------------------------------------- */
+/* ✅ Architecture and Design Section Styles */
+/* ------------------------------------------- */
+.bigdata-architecture {
+  margin-top: 40px;
+}
+
+.bigdata-architecture h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.bigdata-architecture ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bigdata-architecture li {
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 30px;
+  line-height: 1.7;
+  font-size: 16px;
+  color: #333;
+  text-align: justify;
+}
+
+/* Gear icon before architecture list */
+.bigdata-architecture li::before {
+  content: "⚙";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  color: #0077cc;
+  font-size: 15px;
+}
+
+/* ------------------------------------------- */
+/* ✅ Responsive Design */
+/* ------------------------------------------- */
+@media (max-width: 768px) {
+  .bigdata-help h3,
+  .bigdata-architecture h3 {
+    font-size: 18px;
+  }
+
+  .bigdata-help li,
+  .bigdata-architecture li {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 480px) {
+  .bigdata-help,
+  .bigdata-architecture {
+    margin-bottom: 35px;
+  }
+
+  .bigdata-help li::before,
+  .bigdata-architecture li::before {
+    font-size: 13px;
+    top: 4px;
+  }
+}
+
+/* ===========================
+   BIG DATA SECTION STYLES
+=========================== */
+
+.bigdata-container {
+  width: 100%;
+  padding: 60px 8%;
+  background-color: #ffffff;
+}
+
+.bigdata-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.bigdata-text {
+  flex: 1 1 50%;
+  color: #333;
+}
+
+.bigdata-text p {
+  line-height: 1.7;
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.bigdata-text h3 {
+  font-size: 20px;
+  color: #000;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.bigdata-list {
+  list-style: none;
+  padding: 0;
+}
+
+.bigdata-list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #222;
+}
+
+.bigdata-list li::before {
+  content: "➤";
+  position: absolute;
+  left: 0;
+  color: #007bff;
+  font-size: 14px;
+}
+
+.bigdata-image {
+  flex: 1 1 45%;
+  text-align: center;
+}
+
+.bigdata-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .bigdata-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .bigdata-text {
+    flex: 1 1 100%;
+  }
+
+  .bigdata-image {
+    flex: 1 1 100%;
+    margin-bottom: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .bigdata-container {
+    padding: 40px 6%;
+  }
+
+  .bigdata-text p {
+    font-size: 15px;
+  }
+
+  .bigdata-text h3 {
+    font-size: 18px;
+  }
+
+  .bigdata-list li {
+    font-size: 14px;
+  }
+
+  .bigdata-image img {
+    max-width: 90%;
+  }
+}
+
+/* Prosperity Section Styles */
+.prosperity-section {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  margin: 0;
+  padding: 0;
+}
+
+.prosperity-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(25, 40, 50, 0.57);
+  z-index: 1;
+}
+
+.prosperity-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1350px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 52px;
+}
+
+.prosperity-title {
+  color: #fff;
+  font-size: 2.1rem;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: 1px;
+}
+
+.prosperity-desc {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.prosperity-contact-btn {
+  background: #3498db;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 3px;
+  padding: 18px 38px 18px 26px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  margin-left: 32px;
+  box-shadow: 0 2px 8px rgba(30, 60, 120, 0.07);
+  display: flex;
+  align-items: center;
+}
+
+.prosperity-contact-btn:hover {
+  background: #2172b8;
+  color: #fff;
+}
+
+/* Mobile responsive styles for prosperity section */
+@media (max-width: 900px) {
+  .prosperity-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 26px 18px;
+    gap: 24px;
+  }
+  .prosperity-contact-btn {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+    margin-top: 18px;
+  }
+  .prosperity-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+  }
+  .prosperity-desc {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .prosperity-section {
+    min-height: 120px;
+  }
+  .prosperity-title {
+    font-size: 1.1rem;
+  }
+  .prosperity-desc {
+    font-size: 0.95rem;
+  }
+  .prosperity-content {
+    padding: 16px 6px;
+  }
+}
+
+

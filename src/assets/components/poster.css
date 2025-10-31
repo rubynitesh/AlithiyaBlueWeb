@@ -1,0 +1,179 @@
+/* === Existing CSS for services cards remains same === */
+
+/* New Results Section */
+.results-section {
+  padding: 65px 0px;
+  background: #f9f9f9;
+}
+
+.results-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+  /* gap: 30px; */
+   margin-top: 659px;  /* ✅ pushes the whole section below the service cards */
+   width: 101%;
+}
+
+.results-left {
+  flex: 1 1 45%;
+  background: #0a0a0a;
+  color: #fff;
+  padding: 40px;
+  border-radius: 0px;
+}
+
+.results-left .subtitle {
+  color: #1e90ff;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.results-left .title {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color:#1e90ff
+
+}
+
+.results-left .description {
+  margin-bottom: 20px;
+  color: #e2e4d9;
+}
+
+.work-btn {
+  background: #1e90ff;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.work-btn:hover {
+  background: #006ad4;
+}
+
+/* Right Section */
+.results-right {
+  flex: 1 1 45%;
+  background: #1e90ff;
+  color: #fff;
+  padding: 40px;
+  border-radius: 0px;
+}
+
+.results-right .title1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #0a0a0a;
+}
+
+.results-right .description {
+  margin-bottom: 25px;
+  color: #e2e4d9;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.feature .icon {
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .results-container {
+    flex-direction: column;
+  }
+
+  .results-left,
+  .results-right {
+    flex: 1 1 100%;
+  }
+}
+
+.section-padding {
+  padding: 50px 0px;
+}
+
+.row {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px
+}
+
+ @media (min-width: 992px) {
+    .col-lg-12 {
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+.section-title1 {
+    color: #171314 !important;
+}
+
+.section-title {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    line-height: 38px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #3f95d0;
+    margin: 0 0 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+.section-title span {
+    font-size: 16px;
+    line-height: 24px;
+    display: block;
+    font-weight: 500;
+    color: #3f95d0;
+    margin-bottom: 15px;
+}
+
+.row {
+    /* display: -ms-flexbox; */
+    display: flex;
+    /* -ms-flex-wrap: wrap; */
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+@media (min-width: 768px) {
+    .col-md-3 {
+        -ms-flex: 0 0 25%;
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+}

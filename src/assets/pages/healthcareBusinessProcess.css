@@ -1,0 +1,284 @@
+.clinical-header-section {
+  width: 100%;
+  min-height: 110px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border-bottom: 5px solid #fff;
+}
+
+.clinical-header-overlay {
+  width: 100%;
+  min-height: 110px;
+  background: rgba(0, 25, 40, 0.64); /* dark overlay */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.clinical-header-title {
+  color: #fff;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 2.6rem;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+
+.clinical-header-breadcrumb {
+  color: #b2e6f6;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1.16rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.clinical-header-breadcrumb .divider {
+  margin: 0 7px;
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .clinical-header-title {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+  }
+  .clinical-header-breadcrumb {
+    font-size: 0.97rem;
+  }
+  .clinical-header-section,
+  .clinical-header-overlay {
+    min-height: 74px;
+  }
+}
+
+.healthcare-main {
+  width: 100%;
+  background: #fff;
+  padding: 30px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.healthcare-wrapper {
+  max-width: 1060px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 22px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.healthcare-row {
+  display: flex;
+  width: 100%;
+  gap: 34px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Top row: text (left), image (right) */
+.healthcare-row-top .healthcare-col-left {
+  flex: 2;
+}
+.healthcare-row-top .healthcare-col-right {
+  flex: 1;
+  max-width: 260px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.healthcare-col-right img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(65,130,184,0.11);
+  object-fit: cover;
+}
+
+/* Middle row: image (left), text (right) */
+.healthcare-row-middle .healthcare-col-image {
+  flex: 1;
+  max-width: 260px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.healthcare-col-image img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(65,130,184,0.11);
+  object-fit: cover;
+}
+.healthcare-row-middle .healthcare-col-middle-text {
+  flex: 2;
+}
+
+/* Paragraphs */
+.healthcare-paragraph {
+  font-size: 0.99rem;
+  color: #222;
+  line-height: 1.77;
+  font-family: "Open Sans", Arial, sans-serif;
+}
+
+.healthcare-row-bottom .healthcare-col {
+  width: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .healthcare-wrapper {
+    padding: 0 8px;
+    gap: 18px;
+    max-width: 100vw;
+  }
+  .healthcare-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .healthcare-col-right, .healthcare-col-image {
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+  .healthcare-col-right img, .healthcare-col-image img {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .healthcare-wrapper {
+    padding: 0 5px;
+    gap: 10px;
+  }
+  .healthcare-paragraph, .healthcare-col-middle-text {
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+  .healthcare-col-right img, .healthcare-col-image img {
+    border-radius: 7px;
+  }
+}
+
+/* Prosperity Section Styles */
+.prosperity-section {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  margin: 0;
+  padding: 0;
+}
+
+.prosperity-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(25, 40, 50, 0.57);
+  z-index: 1;
+}
+
+.prosperity-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1350px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 52px;
+}
+
+.prosperity-title {
+  color: #fff;
+  font-size: 2.1rem;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: 1px;
+}
+
+.prosperity-desc {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.prosperity-contact-btn {
+  background: #3498db;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 3px;
+  padding: 18px 38px 18px 26px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  margin-left: 32px;
+  box-shadow: 0 2px 8px rgba(30, 60, 120, 0.07);
+  display: flex;
+  align-items: center;
+}
+
+.prosperity-contact-btn:hover {
+  background: #2172b8;
+  color: #fff;
+}
+
+/* Mobile responsive styles for prosperity section */
+@media (max-width: 900px) {
+  .prosperity-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 26px 18px;
+    gap: 24px;
+  }
+  .prosperity-contact-btn {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+    margin-top: 18px;
+  }
+  .prosperity-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+  }
+  .prosperity-desc {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .prosperity-section {
+    min-height: 120px;
+  }
+  .prosperity-title {
+    font-size: 1.1rem;
+  }
+  .prosperity-desc {
+    font-size: 0.95rem;
+  }
+  .prosperity-content {
+    padding: 16px 6px;
+  }
+}

@@ -1,0 +1,200 @@
+.footer-services-columns {
+  display: flex;
+  gap: 35px;
+}
+
+.footer-services-columns ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-services-columns li {
+  margin-bottom: 16px;
+  font-size: 1rem;
+  line-height: 1.5;
+  position: relative;
+  padding-left: 18px;
+  font-weight: bold;
+}
+
+.footer-services-columns li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: #b2e2ff;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 700px) {
+  .footer-services-columns {
+    flex-direction: column;
+    gap: 0;
+  }
+  .footer-services-columns ul {
+    margin-bottom: 8px;
+  }
+}
+
+
+
+.footer-container {
+  background: #3d82ad;
+  color: #fff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  padding-top: 30px;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.footer-section {
+  flex: -1 1 220px;
+  margin-bottom: 30px;
+  min-width: 240px;
+}
+
+.footer-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  line-height: 1.4;
+  position: relative;
+  padding-left: 12px;
+  color: white;
+}
+
+.footer-section ul li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: #b2e2ff;
+  font-size: 1.2rem;
+}
+
+.footer-contact div {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.footer-bottom {
+  background: #3171a3;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+}
+
+.footer-icon {
+  display: inline-block;
+  width: 39px;
+  height: 39px;
+  margin-left: 10px;
+  background: #506b95;
+  border-radius: 50%;
+  position: relative;
+  transition: background 0.2s;
+}
+
+/* .footer-icon.fb-icon { background: #506b95 url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg') center/60% no-repeat; }
+.footer-icon.tw-icon { background: #38a1f3 url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg') center/60% no-repeat; }
+.footer-icon.in-icon { background: #1897d7 url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg') center/60% no-repeat; }
+.footer-icon.mail-icon { background: #a40e03 url('https://img.icons8.com/ios-filled/50/ffffff/new-post.png') center/60% no-repeat; } */
+
+.footer-icon:hover {
+  opacity: 0.8;
+}
+
+/* new  social icons */
+.footer-social {
+  display: flex;
+  gap: 16px;
+}
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #4267b2;
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 1.3rem;
+  transition: background 0.2s;
+}
+.footer-social a[aria-label="Twitter"] {
+  background: #1da1f2;
+}
+.footer-social a[aria-label="LinkedIn"] {
+  background: #0077b5;
+}
+.footer-social a[aria-label="Mail"] {
+  background: #d32f2f;
+}
+.footer-social a:hover {
+  opacity: 0.8;
+}
+
+/* copy right css section */
+/* Copyright text styling */
+.copyright {
+  font-size: 2.20rem;       /* Slightly larger for emphasis */
+  font-weight: 600;         /* Semi-bold */
+  letter-spacing: 0.4px;    /* Modern letter spacing */
+  color: #ffd700;           /* Gold shade for attention */
+  text-shadow: 0 1px 2px rgba(0,0,0,0.08); /* Gentle shadow for depth */
+  font-family: 'Montserrat', Arial, sans-serif;
+  margin-right: 24px;       /* Space from social icons */
+  transition: color 0.2s;
+  justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .footer-main {
+    flex-direction: column;
+    padding: 0 10px;
+  }
+  .footer-section {
+    min-width: 0;
+    width: 100%;
+    margin-bottom: 25px;
+  }
+  .footer-bottom {
+    padding: 18px 10px;
+    flex-direction: column;
+    gap: 9px;
+    align-items: flex-start;
+  }
+  .footer-social {
+    margin-left: 5;
+  }
+
+  .footer-social {
+    gap: 10px;
+  }
+}

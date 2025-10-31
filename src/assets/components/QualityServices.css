@@ -1,0 +1,438 @@
+/* Add margin below slider */
+.services-section {
+  padding: 60px 0;
+  background: #fff;
+  
+}
+
+/* Container and Row (like Bootstrap) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 45px;
+}
+
+/* Section Header */
+.section-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.section-subtitle {
+  color: #0077b6;
+  font-weight: 500;
+  margin-bottom: 8px;
+  justify-content: center;
+    font-size: 1.4rem;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  justify-content: center;
+  color: #3f95d0;
+}
+
+/* Service Card */
+.service-card {
+  flex: 1 1 calc(33.333% - 20px);
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  max-width: 360px;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.service-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.service-content {
+  padding: 20px;
+}
+
+.service-content h5 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.service-content p {
+  font-size: 1.3rem;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .service-card {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+@media (max-width: 600px) {
+  .service-card {
+    flex: 1 1 100%;
+  }
+}
+
+/* === Existing CSS for services cards remains same === */
+
+/* New Results Section */
+.results-section {
+  padding: 0px 0px;
+  background: #f9f9f9;
+}
+
+.results-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+  /* gap: 30px; */
+   margin-top: 659px;  /* ✅ pushes the whole section below the service cards */
+}
+
+.results-left {
+  flex: 1 1 45%;
+  background: #0a0a0a;
+  color: #fff;
+  padding: 40px;
+  border-radius: 0px;
+}
+
+.results-left .subtitle {
+  color: #1e90ff;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.results-left .title {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color:#1e90ff
+
+}
+
+.results-left .description {
+  margin-bottom: 20px;
+  color: #e2e4d9;
+}
+
+.work-btn {
+  background: #1e90ff;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.work-btn:hover {
+  background: #006ad4;
+}
+
+/* Right Section */
+.results-right {
+  flex: 1 1 45%;
+  background: #1e90ff;
+  color: #fff;
+  padding: 40px;
+  border-radius: 0px;
+}
+
+.results-right .title1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #0a0a0a;
+}
+
+.results-right .description {
+  margin-bottom: 25px;
+  color: #e2e4d9;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.feature .icon {
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .results-container {
+    flex-direction: column;
+  }
+
+  .results-left,
+  .results-right {
+    flex: 1 1 100%;
+  }
+}
+
+.section-padding {
+  padding: 0px 0px;
+}
+
+.row {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px
+}
+
+ @media (min-width: 992px) {
+    .col-lg-12 {
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+.section-title1 {
+    color: #171314 !important;
+}
+
+.section-title {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    line-height: 38px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #3f95d0;
+    margin: 0 0 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+.section-title span {
+    font-size: 16px;
+    line-height: 24px;
+    display: block;
+    font-weight: 500;
+    color: #3f95d0;
+    margin-bottom: 15px;
+}
+
+.row {
+    /* display: -ms-flexbox; */
+    display: flex;
+    /* -ms-flex-wrap: wrap; */
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+@media (min-width: 768px) {
+    .col-md-3 {
+        -ms-flex: 0 0 25%;
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+}
+
+/* eddited by Nitesh */
+
+/* Scoped fixes for #ts-working-process */
+/* #ts-working-process .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -15px;
+  margin-right: -15px;
+} */
+
+#ts-working-process .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 0;
+  margin-right: 0;
+  gap: 0;
+}
+#ts-working-process .row > * {
+  margin: 0;
+  padding: 0;
+}
+
+/* Animation */
+/* 🔹 Initial state for all children */
+#ts-working-process .row > * {
+  opacity: 0;
+  transform: translateY(40px); /* Start slightly lower */
+  transition: all 0.6s ease-out;
+}
+
+/* 🔹 Fade-in & slide-up animation */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🔹 Apply animation with delay for stagger effect */
+#ts-working-process .row > * {
+  animation: fadeSlideUp 0.8s ease-out forwards;
+}
+
+#ts-working-process .row > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+#ts-working-process .row > *:nth-child(2) {
+  animation-delay: 0.3s;
+}
+#ts-working-process .row > *:nth-child(3) {
+  animation-delay: 0.5s;
+}
+#ts-working-process .row > *:nth-child(4) {
+  animation-delay: 0.7s;
+}
+
+
+/* ensure bootstrap-like center helper works */
+#ts-working-process .justify-content-center {
+  justify-content: center !important;
+}
+
+/* Make each working box a consistent column so icons align on the same horizontal line */
+.ts-working-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 320px;        /* important: keeps all boxes same height so their icons are parallel */
+  padding-top: 10px;
+  margin-bottom: 32px;
+}
+
+/* Icon circle wrapper */
+.ts-working-box .working-icon-wrapper {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 1px solid #55b6e4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  position: relative;
+  z-index: 2;
+  padding: 10px;
+}
+
+/* inner icon (keeps image centered) */
+.ts-working-box .working-icon {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e2e4d9;
+  position: relative;
+}
+
+/* number badge */
+.working-process-number {
+  position: absolute;
+  top: -12px;       /* pull badge a bit above the circle */
+  right: -12px;     /* place at top-right outside the circle */
+  background: #55b6e4;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  color: #000;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* title under icon */
+.ts-working-box h3 {
+  font-size: 18px;
+  color: #1077e0;
+  margin-top: 8px;
+}
+
+/* temporarily disable the :after arrow that was shifting layout;
+   re-enable later with correct positioning if you need it */
+.ts-working-box .working-icon-wrapper .working-icon:after {
+  display: none !important;
+}
+
+/* responsive adjustments */
+@media (max-width: 992px) {
+  .ts-working-box {
+    min-height: auto;
+    padding-top: 8px;
+  }
+  .ts-working-box .working-icon-wrapper {
+    width: 160px;
+    height: 160px;
+  }
+  .working-process-number {
+    top: -10px;
+    right: -10px;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 16px;
+  }
+}
+
+.ts-working-box .working-icon-wrapper .working-icon:after {
+    position: absolute;
+    content: "";
+    background-image: url(../../image/arrow.png);
+    right: 75px;
+    top: 50%;
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+}
+
+

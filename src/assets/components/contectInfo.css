@@ -1,0 +1,79 @@
+/* CTA Section */
+.ts-cta-area {
+    background-image: url(/src/image/cta_img.jpg);
+    padding: 55px 0;
+    color: #ffffff;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: inherit;
+    background-position: center;
+    margin-top: 280px;   /* ✅ bigger space from 'How we work' */
+    position: relative;
+    z-index: 1;
+}
+
+/* Ensure "How we work" section has bottom spacing */
+#ts-working-process {
+    margin-bottom: 100px;  /* ✅ extra breathing room */
+}
+
+/* CTA heading inside section */
+.ts-cta-area .cta-title h2 {
+    color: #fff !important;
+    font-size: 32px;
+    line-height: 40px;
+}
+
+/* ✅ Mobile responsiveness */
+@media (max-width: 992px) {
+    .ts-cta-area {
+        margin-top: 80px;   /* smaller gap on tablets */
+        padding: 40px 20px; /* adjust padding for small screens */
+        text-align: center; /* center align for mobile */
+    }
+
+    #ts-working-process {
+        margin-bottom: 60px; /* less gap on smaller screens */
+    }
+
+    .ts-cta-area .cta-title h2 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .ts-cta-area .cta-btn {
+        text-align: center !important;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .ts-cta-area {
+        margin-top: 60px;   /* tighter spacing for phones */
+        padding: 30px 15px;
+    }
+
+    #ts-working-process {
+        margin-bottom: 40px;
+    }
+
+    .ts-cta-area .cta-title h2 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+}
+
+.ts-cta-area .cta-btn .btn-primary {
+    background: #3f95d0;
+    color: #fff;
+    border: 1px solid #3f95d0;
+    text-transform: uppercase;
+}
+
+p {
+    font-size: 16px;
+    line-height: 26px;
+    margin: 0 0 15px;
+    font-family: "Open Sans", sans-serif;
+    color: white;
+}
