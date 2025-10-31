@@ -1,6 +1,6 @@
 // TopBar.jsx
 import React from 'react';
-import './TopBar.css';
+import 'src\assets\components\topBar.css';
 import { FaFacebookF, FaTwitter, FaLinkedinIn, FaEnvelope } from 'react-icons/fa';
 import { Link } from "react-router-dom";
 
