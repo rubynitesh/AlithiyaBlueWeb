@@ -4,7 +4,7 @@ import headerBg from "../../image/banner_img.jpg";
 import globeImg from "../../image/Bus3.jpg"; 
 import prosperityBg from "../../image/cta_img.jpg";
 
-import "./hybrid(MODC).css";
+import "./HybridMODC.css";
 const HybridMODC = () => {
 
     return(

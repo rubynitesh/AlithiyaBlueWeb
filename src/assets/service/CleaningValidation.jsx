@@ -4,7 +4,7 @@ import React from 'react'
 import headerBg from "../../image/banner_img.jpg";
 import cleaningImage from "../../image/CleningValidation2.jpeg"; // replace with your actual image path
 import prosperityBg from "../../image/cta_img.jpg";
-import "./cleaningValidation.css"
+import "./CleaningValidation.css"
 const CleaningValidation = () => {
   return (
     <>

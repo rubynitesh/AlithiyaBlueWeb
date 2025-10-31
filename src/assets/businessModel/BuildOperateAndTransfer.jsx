@@ -4,7 +4,7 @@ import headerBg from "../../image/banner_img.jpg";
 import botImage from "../../image/BUs4.jpg"; 
 
 
-import "./buildOperateAndTransfer.css";
+import "./BuildOperateAndTransfer.css";
 
 const BuildOperateAndTransfer = () => {
 

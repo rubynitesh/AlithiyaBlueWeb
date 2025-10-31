@@ -5,7 +5,7 @@ import qaImage from "../../image/QualityAssurence.jpg"; // ← replace with your
 import prosperityBg from "../../image/cta_img.jpg";
 
 
-import "./qualityAssuranceEngineering.css";
+import "./QualityAssuranceEngineering.css";
 
 const QualityAssuranceEngineering = () => {
   return (

@@ -1,4 +1,4 @@
-import "./contectInfo.css";
+import "./ContectInfo.css";
 const ContectInfo = () => {
   return (
     <> 

@@ -1,5 +1,5 @@
 import React from "react";
-import "./clinicalStrategyDevelopment.css";
+import "./ClinicalStrategyDevelopment.css";
 import headerBg from "../../image/banner_img.jpg";
 import strategyImg from "../../image/Clinical-Strategy.png";
 import prosperityBg from "../../image/cta_img.jpg";

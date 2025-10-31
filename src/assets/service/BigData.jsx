@@ -3,7 +3,7 @@ import headerBg from "../../image/banner_img.jpg";
 import bigDataImg from "../../image/BigData.jpeg"; // ← Replace with your actual image path
 import prosperityBg from "../../image/cta_img.jpg";
 
-import "./bigData.css";
+import "./BigData.css";
 
 const BigData = () => {
   return (

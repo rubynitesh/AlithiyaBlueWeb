@@ -6,7 +6,7 @@ import microsoftImg from "../../image/Microsoft.jpg"; // ← replace with your a
 import prosperityBg from "../../image/cta_img.jpg";
 
 
-import "./microsoft.css"
+import "./Microsoft.css"
 
 const Microsoft = () => {
   return (

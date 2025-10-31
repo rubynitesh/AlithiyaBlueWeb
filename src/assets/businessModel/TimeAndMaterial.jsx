@@ -4,7 +4,7 @@ import headerBg from "../../image/banner_img.jpg";
 import teamImg from "../../image/bus1.jpg";
 import prosperityBg from "../../image/cta_img.jpg";
 
-import "./timeAndMaterial.css";
+import "./TimeAndMaterial.css";
 const TimeAndMaterial = () => {
 
     return(

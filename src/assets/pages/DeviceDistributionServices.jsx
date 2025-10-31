@@ -2,7 +2,7 @@ import React from "react";
 import headerBg from "../../image/banner_img.jpg";
 import deviceImg from "../../image/device-distribution-services.png"; // Update the image path
 import prosperityBg from "../../image/cta_img.jpg";
-import "./deviceDistributionServices.css"
+import "./DeviceDistributionServices.css"
 
 
 const servicesList = [

@@ -6,7 +6,7 @@ import javaImg from "../../image/java.png";
 import prosperityBg from "../../image/cta_img.jpg";
 
 
-import "./java.css"
+import "./Java.css"
 
 const Java = () => {
   return (

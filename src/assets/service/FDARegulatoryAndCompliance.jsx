@@ -6,7 +6,7 @@ import prosperityBg from "../../image/cta_img.jpg";
 
 
 
-import "./fDARegulatoryAndCompliance.css";
+import "./FDARegulatoryAndCompliance.css";
 
 const FDARegulatoryAndCompliance = () => {
   return (

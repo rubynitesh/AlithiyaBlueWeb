@@ -1,6 +1,6 @@
 // import React from 'react'
 import React, { useState, useEffect, useRef } from 'react'
-import "../pages/aboutUs.css"
+import "../pages/AboutUs.css"
 import headerBg from "../../image/banner_img.jpg";
 import aboutImg from "../../image/1.jpg";
 import philosophyImg from "../../image/aboutimg3.webp";

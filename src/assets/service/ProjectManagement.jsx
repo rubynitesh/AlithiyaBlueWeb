@@ -3,7 +3,7 @@ import React from 'react'
 import headerBg from "../../image/banner_img.jpg";
 import projectImage from "../../image/validationEng.jpg"; // replace with your actual image path
 import prosperityBg from "../../image/cta_img.jpg";
-import "./projectManagement.css";
+import "./ProjectManagement.css";
 const ProjectManagement = () => {
   return (
      <>

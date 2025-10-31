@@ -1,5 +1,5 @@
 import React from "react";
-import "./poster.css";
+import "./Poster.css";
 const Poster = () => {
   return (
     <>

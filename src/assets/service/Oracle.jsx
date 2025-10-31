@@ -4,7 +4,7 @@ import headerBg from "../../image/banner_img.jpg";
 import oracleImg from "../../image/Oracle.png"; 
 import prosperityBg from "../../image/cta_img.jpg";
 
-import "./oracle.css";
+import "./Oracle.css";
 
 const Oracle = () => {
   return (

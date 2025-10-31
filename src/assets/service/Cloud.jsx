@@ -5,7 +5,7 @@ import headerBg from "../../image/banner_img.jpg";
 import cloudImg from "../../image/cloud.jpg"; // <-- Replace with your actual cloud image path
 import prosperityBg from "../../image/cta_img.jpg";
 
-import "./cloud.css";
+import "./Cloud.css";
 const Cloud = () => {
   return (
    <>

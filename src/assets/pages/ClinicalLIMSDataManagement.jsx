@@ -4,7 +4,7 @@ import headerBg from "../../image/banner_img.jpg";
 import limsImg from "../../image/clinical-data-management.png"; // Update with your actual image path
 import prosperityBg from "../../image/cta_img.jpg";
 
-import "./clinicalLIMSDataManagement.css";
+import "./ClinicalLIMSDataManagement.css";
 
 const limsFeatures = [
   "Custom Designed Data Entry Screens",

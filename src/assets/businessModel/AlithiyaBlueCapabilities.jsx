@@ -5,7 +5,7 @@ import capabilityImg from "../../image/BUS2.jpg";
 import prosperityBg from "../../image/cta_img.jpg";
 
 
-import "./alithiyaBlueCapabilities.css";
+import "./AlithiyaBlueCapabilities.css";
 
 const AlithiyaBlueCapabilities = () => {
 
