@@ -1,9 +1,17 @@
 import React from "react";
-import headerBg from "../../image/banner_img.jpg";
+// import headerBg from "../../image/banner_img.jpg";
 
-import processImg1 from "../../image/healthcare-business-process.png"; // top-right image
-import processImg2 from "../../image/healthcare-business-process-1.png"; // middle-left image
-import prosperityBg from "../../image/cta_img.jpg";
+// import processImg1 from "../../image/healthcare-business-process.png"; // top-right image
+// import processImg2 from "../../image/healthcare-business-process-1.png"; // middle-left image
+// import prosperityBg from "../../image/cta_img.jpg";
+
+
+import headerBg from "/image/banner_img.jpg";
+import prosperityBg from "/image/cta_img.jpg";
+import processImg1 from "/image/healthcare-business-process.png"; // top-right image
+import processImg2 from "/image/healthcare-business-process-1.png"; // middle-left image
+
+
 import "./HealthcareBusinessProcess.css";
 
 

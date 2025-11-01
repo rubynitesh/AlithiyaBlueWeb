@@ -1,5 +1,9 @@
 // Update the path to your actual background image
-import headerBg from "../../image/banner_img.jpg";
+// import headerBg from "../../image/banner_img.jpg";
+
+import headerBg from "/image/banner_img.jpg";
+
+
 import "./GetInTuch.css";
 import React, { useState } from "react";
 import { MdLocationOn } from "react-icons/md";

@@ -1,9 +1,14 @@
 import React from 'react'
 
 // Update the path to your actual background image
-import headerBg from "../../image/banner_img.jpg";
-import cloudImg from "../../image/cloud.jpg"; // <-- Replace with your actual cloud image path
-import prosperityBg from "../../image/cta_img.jpg";
+// import headerBg from "../../image/banner_img.jpg";
+// import cloudImg from "../../image/cloud.jpg"; // <-- Replace with your actual cloud image path
+// import prosperityBg from "../../image/cta_img.jpg";
+
+import headerBg from "/image/banner_img.jpg";
+import prosperityBg from "/image/cta_img.jpg";
+import cloudImg from "/image/cloud.jpg"; // <-- Replace with your actual cloud image path
+
 
 import "./Cloud.css";
 const Cloud = () => {

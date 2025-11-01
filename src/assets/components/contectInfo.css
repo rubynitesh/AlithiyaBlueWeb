@@ -1,6 +1,7 @@
 /* CTA Section */
-.ts-cta-area {
-    background-image: url(/src/image/cta_img.jpg);
+.ts-cta-area { 
+    /* background-image: url(/src/image/cta_img.jpg); */
+     background-image: url(/image/cta_img.jpg);
     padding: 55px 0;
     color: #ffffff;
     background-repeat: no-repeat;
@@ -75,5 +76,6 @@ p {
     line-height: 26px;
     margin: 0 0 15px;
     font-family: "Open Sans", sans-serif;
-    color: white;
+    color: rgb(253, 248, 248);
 }
+

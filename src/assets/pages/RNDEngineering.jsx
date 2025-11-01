@@ -1,9 +1,15 @@
 import React from "react";
 import "./RNDEngineering.css";
-import headerBg from "../../image/banner_img.jpg";
-import rndLeftImg from "../../image/rnd-engineering.jpg"; // Left R&D image
-import rndRightImg from "../../image/rnd-engineering-1.jpg";
-import prosperityBg from "../../image/cta_img.jpg";
+// import headerBg from "../../image/banner_img.jpg";
+// import rndLeftImg from "../../image/rnd-engineering.jpg"; // Left R&D image
+// import rndRightImg from "../../image/rnd-engineering-1.jpg";
+// import prosperityBg from "../../image/cta_img.jpg";
+
+import headerBg from "/image/banner_img.jpg";
+import prosperityBg from "/image/cta_img.jpg";
+import rndLeftImg from "/image/rnd-engineering.jpg"; // Left R&D image
+import rndRightImg from "/image/rnd-engineering-1.jpg";
+
 const RNDEngineering = () => {
 
   return(

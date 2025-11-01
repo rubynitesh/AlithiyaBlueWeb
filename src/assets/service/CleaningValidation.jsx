@@ -1,9 +1,15 @@
 import React from 'react'
 
 // Update the path to your actual background image
-import headerBg from "../../image/banner_img.jpg";
-import cleaningImage from "../../image/CleningValidation2.jpeg"; // replace with your actual image path
-import prosperityBg from "../../image/cta_img.jpg";
+// import headerBg from "../../image/banner_img.jpg";
+// import cleaningImage from "../../image/CleningValidation2.jpeg"; // replace with your actual image path
+// import prosperityBg from "../../image/cta_img.jpg";
+
+import headerBg from "/image/banner_img.jpg";
+import prosperityBg from "/image/cta_img.jpg";
+import cleaningImage from "/image/CleningValidation2.jpeg"; // replace with your actual image path
+
+
 import "./CleaningValidation.css"
 const CleaningValidation = () => {
   return (

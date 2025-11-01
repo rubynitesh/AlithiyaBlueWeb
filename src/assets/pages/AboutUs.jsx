@@ -1,15 +1,28 @@
 // import React from 'react'
 import React, { useState, useEffect, useRef } from 'react'
 import "../pages/AboutUs.css"
-import headerBg from "../../image/banner_img.jpg";
-import aboutImg from "../../image/1.jpg";
-import philosophyImg from "../../image/aboutimg3.webp";
-import expertiseImg from "../../image/aboutImg1.webp";
-import servicesImg from "../../image/aboutimg2.webp";
+// import headerBg from "../../image/banner_img.jpg";
+// import aboutImg from "../../image/1.jpg";
+// import philosophyImg from "../../image/aboutimg3.webp";
+// import expertiseImg from "../../image/aboutImg1.webp";
+// import servicesImg from "../../image/aboutimg2.webp";
+
+import headerBg from "/image/banner_img.jpg";
+import aboutImg from "/image/1.jpg";
+import philosophyImg from "/image/aboutimg3.webp";
+import expertiseImg from "/image/aboutImg1.webp";
+import servicesImg from "/image/aboutimg2.webp";
+
 // Import feature icons (add these images to your project)
-import qualityIcon from "../../image/1.png";
-import experienceIcon from "../../image/2.png";
-import professionalsIcon from "../../image/3.png";
+// import qualityIcon from "../../image/1.png";
+// import experienceIcon from "../../image/2.png";
+// import professionalsIcon from "../../image/3.png";
+
+import qualityIcon from "/image/1.png";
+import experienceIcon from "/image/2.png";
+import professionalsIcon from "/image/3.png";
+
+
 const AboutUs = () => {
 
   const [counts, setCounts] = useState({

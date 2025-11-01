@@ -1,9 +1,13 @@
 import React from "react";
 
 // Update the path to your actual background image
-import headerBg from "../../image/banner_img.jpg";
-import clinicalImg from "../../image/img1.jpg";
-import prosperityBg from "../../image/cta_img.jpg";
+// import headerBg from "../../image/banner_img.jpg";
+// import clinicalImg from "../../image/img1.jpg";
+// import prosperityBg from "../../image/cta_img.jpg";
+
+import clinicalImg from "/image/img1.jpg";
+import headerBg from "/image/banner_img.jpg";
+import prosperityBg from "/image/cta_img.jpg";
 import "./ClinicalServices.css";
 
 const bulletList = [

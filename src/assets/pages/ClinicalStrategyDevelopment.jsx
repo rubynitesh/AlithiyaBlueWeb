@@ -1,8 +1,12 @@
 import React from "react";
 import "./ClinicalStrategyDevelopment.css";
-import headerBg from "../../image/banner_img.jpg";
-import strategyImg from "../../image/Clinical-Strategy.png";
-import prosperityBg from "../../image/cta_img.jpg";
+// import headerBg from "../../image/banner_img.jpg";
+// import strategyImg from "../../image/Clinical-Strategy.png";
+// import prosperityBg from "../../image/cta_img.jpg";
+
+import strategyImg from "/image/Clinical-Strategy.png";
+import headerBg from "/image/banner_img.jpg";
+import prosperityBg from "/image/cta_img.jpg";
 
 const leftList = [
   "Protocol",

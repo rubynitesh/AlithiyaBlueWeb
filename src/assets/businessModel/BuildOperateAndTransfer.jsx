@@ -1,7 +1,11 @@
 import React from "react";
 // Update the path to your actual background image
-import headerBg from "../../image/banner_img.jpg";
-import botImage from "../../image/BUs4.jpg"; 
+// import headerBg from "../../image/banner_img.jpg";
+// import botImage from "../../image/BUs4.jpg"; 
+
+import headerBg from "/image/banner_img.jpg";
+import botImage from "/image/BUs4.jpg";
+
 
 
 import "./BuildOperateAndTransfer.css";

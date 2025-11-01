@@ -14,7 +14,8 @@ const QualityServices = () => {
           {/* Service 1 */}
           <div className="service-card">
             <img
-              src="src/image/service1.jpg"
+              //src="src/image/service1.jpg"
+              src="/image/service1.jpg"
               alt="Validation Engineering"
               className="service-img"
             />
@@ -33,7 +34,8 @@ const QualityServices = () => {
           {/* Service 2 */}
           <div className="service-card">
             <img
-              src="src/image/service2.jpg"
+              // src="src/image/service2.jpg"
+              src="/image/service2.jpg"
               alt="Cleaning Validation"
               className="service-img"
             />
@@ -51,7 +53,8 @@ const QualityServices = () => {
           {/* Service 3 */}
           <div className="service-card">
             <img
-              src="src/image/service3.jpg"
+              // src="src/image/service3.jpg"
+              src="/image/service3.jpg"
               alt="Project Management"
               className="service-img"
             />
@@ -68,7 +71,8 @@ const QualityServices = () => {
             {/* Service 4 */}
           <div className="service-card">
             <img
-              src="src\image\service4.jpg"
+              // src="src\image\service4.jpg"
+              src="/image/service4.jpg"
               alt="Business Analyst"
               className="service-img"
             />
@@ -86,7 +90,8 @@ const QualityServices = () => {
            {/* Service 5 */}
           <div className="service-card">
             <img
-              src="src\image\service5.jpg"
+              // src="src\image\service5.jpg"
+              src="/image/slider5.jpg"
               alt="Big Data"
               className="service-img"
             />
@@ -102,7 +107,8 @@ const QualityServices = () => {
            {/* Service 6 */}
           <div className="service-card">
             <img
-              src="src\image\service6.jpg"
+              // src="src\image\service6.jpg"
+              src="/image/slider6.jpg"
               alt="Medical Device QMS"
               className="service-img"
             />

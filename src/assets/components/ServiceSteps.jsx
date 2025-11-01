@@ -25,7 +25,8 @@ const ServiceSteps = () => {
         <div className="ts-working-box">
           <div className="working-icon-wrapper">
             <div className="working-icon first">
-              <img src="src/image/working1.png" alt="Recruitment" className="img-fluid" />
+              {/* src/image/working1.png */}
+              <img src="/image/working1.png" alt="Recruitment" className="img-fluid" />
               <span className="working-process-number">1</span>
             </div>
           </div>
@@ -39,7 +40,8 @@ const ServiceSteps = () => {
         <div className="ts-working-box">
           <div className="working-icon-wrapper">
             <div className="working-icon second after">
-              <img src="src/image/working2.png" alt="Training" className="img-fluid" />
+              {/* src/image/working2.png */}
+              <img src="/image/working2.png" alt="Training" className="img-fluid" />
               <span className="working-process-number">2</span>
             </div>
           </div>
@@ -51,7 +53,8 @@ const ServiceSteps = () => {
         <div className="ts-working-box">
           <div className="working-icon-wrapper">
             <div className="working-icon third after">
-              <img src="src/image/working3.png" alt="Execution" className="img-fluid" />
+              {/* src/image/working3.png */}
+              <img src="/image/working3.png" alt="Execution" className="img-fluid" />
               <span className="working-process-number">3</span>
             </div>
           </div>
@@ -63,7 +66,8 @@ const ServiceSteps = () => {
         <div className="ts-working-box">
           <div className="working-icon-wrapper">
             <div className="working-icon fourth after">
-              <img src="src/image/working4.png" alt="Delivery" className="img-fluid" />
+              {/* src/image/working4.png */}
+              <img src="/image/working4.png" alt="Delivery" className="img-fluid" />
               <span className="working-process-number">4</span>
             </div>
           </div>

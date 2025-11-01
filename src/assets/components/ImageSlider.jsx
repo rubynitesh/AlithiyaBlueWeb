@@ -21,7 +21,8 @@ const ImageSlider = () => {
   const slides = [
     {
       id: 1,
-      img: "src/image/slider4.jpg",
+      //img: "src/image/slider4.jpg",
+      img: "/image/slider4.jpg",
       title: "Welcome to AlithiyaBlue",
       text: "Innovating Life Science & Business Models",
       btnText: "Contect Us",
@@ -29,7 +30,8 @@ const ImageSlider = () => {
     },
     {
       id: 2,
-      img: "src/image/slider5.jpg",
+      //img: "src/image/slider5.jpg",
+      img: "/image/slider5.jpg",
       title: "Life Science Solutions",
       text: "Empowering research with technology",
       btnText: "Contect Us",
@@ -37,7 +39,8 @@ const ImageSlider = () => {
     },
     {
       id: 3,
-      img: "src/image/slider6.jpg",
+      // img: "src/image/slider6.jpg",
+      img: "/image/slider6.jpg",
       title: "Business Models",
       text: "Driving growth and innovation",
       btnText: "Contect Us",

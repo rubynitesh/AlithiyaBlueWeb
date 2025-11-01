@@ -1,7 +1,11 @@
 import React from "react";
 // Update the path to your actual background image
-import headerBg from "../../image/banner_img.jpg";
-import prosperityBg from "../../image/cta_img.jpg";
+//  import headerBg from "../../image/banner_img.jpg";
+// import prosperityBg from "../../image/cta_img.jpg";
+
+import headerBg from "/image/banner_img.jpg";
+import prosperityBg from "/image/cta_img.jpg";
+
 import "./QualityMonitoring.css";
 const QualityMonitoring = () => {
 
